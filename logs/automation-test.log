@@ -1,0 +1,1319 @@
+2025-12-13 02:04:29 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+2025-12-13 02:04:29 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:04:32 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:04:32 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:04:34 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:04:34 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:04:34 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:04:34 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithEmptyMessage
+2025-12-13 02:04:34 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:04:34 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:04:39 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:04:39 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:04:39 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:04:39 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:04:39 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:04:39 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='name']
+2025-12-13 02:04:39 [main] INFO  com.automation.pages.ContactPage - Entering email: john@example.com
+2025-12-13 02:04:39 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='email']
+2025-12-13 02:04:39 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test Subject
+2025-12-13 02:04:39 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='subject']
+2025-12-13 02:04:40 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:04:40 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //input[@name='submit']
+2025-12-13 02:04:40 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:04:40 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with empty message
+2025-12-13 02:04:41 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:04:41 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:04:41 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithEmptyMessage passed
+2025-12-13 02:04:41 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:04:42 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:04:42 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:04:42 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:04:42 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:04:43 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:04:43 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:04:43 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:04:43 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithEmptyName
+2025-12-13 02:04:43 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:04:43 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:04:45 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:04:45 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:04:45 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:04:45 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:04:45 [main] INFO  com.automation.pages.ContactPage - Entering email: test@example.com
+2025-12-13 02:04:45 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='email']
+2025-12-13 02:04:45 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test
+2025-12-13 02:04:45 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='subject']
+2025-12-13 02:04:45 [main] INFO  com.automation.pages.ContactPage - Entering message: Message
+2025-12-13 02:04:45 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //textarea[@name='message']
+2025-12-13 02:04:45 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:04:45 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //input[@name='submit']
+2025-12-13 02:04:46 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:04:46 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with empty name
+2025-12-13 02:04:47 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:04:47 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:04:47 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithEmptyName passed
+2025-12-13 02:04:47 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:04:47 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:04:47 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:04:47 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:04:47 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:04:48 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:04:48 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:04:48 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:04:48 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithInvalidEmail
+2025-12-13 02:04:48 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:04:48 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:04:51 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:04:51 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:04:51 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:04:51 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:04:51 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:04:51 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='name']
+2025-12-13 02:04:51 [main] INFO  com.automation.pages.ContactPage - Entering email: notanemail
+2025-12-13 02:04:51 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='email']
+2025-12-13 02:04:51 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test
+2025-12-13 02:04:51 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='subject']
+2025-12-13 02:04:52 [main] INFO  com.automation.pages.ContactPage - Entering message: Message
+2025-12-13 02:04:52 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //textarea[@name='message']
+2025-12-13 02:04:52 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:04:52 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //input[@name='submit']
+2025-12-13 02:04:52 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:05:02 [main] WARN  com.automation.pages.ContactPage - No alert found after form submission
+2025-12-13 02:05:02 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with invalid email format
+2025-12-13 02:05:04 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:05:04 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:05:04 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithInvalidEmail passed
+2025-12-13 02:05:04 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:05:04 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:05:04 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:05:04 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:05:04 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:05:06 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:05:06 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:05:06 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:05:06 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithLongText
+2025-12-13 02:05:06 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:05:06 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:05:11 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:05:11 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:05:11 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:05:12 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:05:12 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:05:12 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='name']
+2025-12-13 02:05:12 [main] INFO  com.automation.pages.ContactPage - Entering email: john@example.com
+2025-12-13 02:05:12 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='email']
+2025-12-13 02:05:12 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test Subject
+2025-12-13 02:05:12 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='subject']
+2025-12-13 02:05:12 [main] INFO  com.automation.pages.ContactPage - Entering message: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+2025-12-13 02:05:12 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //textarea[@name='message']
+2025-12-13 02:05:25 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:05:25 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //input[@name='submit']
+2025-12-13 02:05:25 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:05:25 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with long text input
+2025-12-13 02:05:27 [main] INFO  com.automation.pages.ContactPage - Checking if success message is displayed
+2025-12-13 02:05:27 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:05:37 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:05:37 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:05:37 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:05:37 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithLongText passed
+2025-12-13 02:05:37 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:05:37 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:05:37 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:05:37 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:05:37 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:05:38 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:05:38 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:05:38 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:05:38 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithSpecialCharacters
+2025-12-13 02:05:38 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:05:38 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:05:43 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:05:43 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:05:43 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:05:43 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:05:43 [main] INFO  com.automation.pages.ContactPage - Filling and submitting contact form
+2025-12-13 02:05:43 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:05:43 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='name']
+2025-12-13 02:05:43 [main] INFO  com.automation.pages.ContactPage - Entering email: john@example.com
+2025-12-13 02:05:43 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='email']
+2025-12-13 02:05:43 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test Subject
+2025-12-13 02:05:43 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='subject']
+2025-12-13 02:05:43 [main] INFO  com.automation.pages.ContactPage - Entering message: Test message with special chars: <>&"'`!@#$%^&*()
+2025-12-13 02:05:43 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //textarea[@name='message']
+2025-12-13 02:05:44 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:05:44 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //input[@name='submit']
+2025-12-13 02:05:44 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:05:44 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with special characters
+2025-12-13 02:05:46 [main] INFO  com.automation.pages.ContactPage - Checking if success message is displayed
+2025-12-13 02:05:46 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:05:56 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:05:56 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:05:56 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:05:56 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithSpecialCharacters passed
+2025-12-13 02:05:56 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:05:56 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:05:56 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:05:56 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:05:56 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:05:57 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:05:57 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:05:57 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:05:57 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactPageNavigation
+2025-12-13 02:05:57 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:05:57 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:06:23 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:06:23 [main] INFO  com.automation.pages.ContactPage - Checking if contact heading is displayed
+2025-12-13 02:06:23 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //h2[@class='title text-center']
+2025-12-13 02:06:23 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:06:23 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:06:23 [main] INFO  com.automation.pages.ContactPage - Getting current URL
+2025-12-13 02:06:23 [main] INFO  com.automation.base.BasePage - Getting current URL
+2025-12-13 02:06:23 [main] INFO  c.a.tests.AutomationExerciseTest - testContactPageNavigation passed
+2025-12-13 02:06:23 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:06:23 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:06:23 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:06:24 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:06:24 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:06:24 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:06:24 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:06:24 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:06:24 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginThenContactForm
+2025-12-13 02:06:24 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:06:24 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:06:27 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:06:27 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:06:27 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:06:27 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:06:27 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:06:27 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:06:30 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:06:30 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:06:30 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:06:30 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:06:30 [main] INFO  com.automation.pages.ContactPage - Filling and submitting contact form
+2025-12-13 02:06:30 [main] INFO  com.automation.pages.ContactPage - Entering name: Jane Smith
+2025-12-13 02:06:30 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='name']
+2025-12-13 02:06:30 [main] INFO  com.automation.pages.ContactPage - Entering email: jane@example.com
+2025-12-13 02:06:30 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='email']
+2025-12-13 02:06:31 [main] INFO  com.automation.pages.ContactPage - Entering subject: Inquiry
+2025-12-13 02:06:31 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='subject']
+2025-12-13 02:06:31 [main] INFO  com.automation.pages.ContactPage - Entering message: I have a question about your services
+2025-12-13 02:06:31 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //textarea[@name='message']
+2025-12-13 02:06:31 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:06:31 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //input[@name='submit']
+2025-12-13 02:06:31 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:06:31 [main] INFO  c.a.tests.AutomationExerciseTest - Contact form submitted
+2025-12-13 02:06:33 [main] INFO  com.automation.pages.ContactPage - Checking if success message is displayed
+2025-12-13 02:06:33 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:06:43 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:06:43 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:06:43 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:06:43 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginThenContactForm passed
+2025-12-13 02:06:43 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:06:44 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:06:44 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:06:44 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:06:44 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:06:45 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:06:45 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:06:45 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:06:45 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithEmptyEmail
+2025-12-13 02:06:45 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:06:45 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:06:47 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:06:47 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:06:47 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:06:47 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:06:47 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:06:47 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='password']
+2025-12-13 02:06:47 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:06:47 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //form[@action='/login']//button[contains(text(), 'Login')]
+2025-12-13 02:06:48 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with empty email
+2025-12-13 02:06:49 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:06:49 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:06:59 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:06:59 [main] INFO  com.automation.pages.LoginPage - Checking if login form is displayed
+2025-12-13 02:06:59 [main] INFO  com.automation.base.BasePage - Checking if element is present: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:06:59 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithEmptyEmail passed
+2025-12-13 02:06:59 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:07:00 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:07:00 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:07:00 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:07:00 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:07:01 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:07:01 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:07:01 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:07:01 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithEmptyPassword
+2025-12-13 02:07:01 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:07:01 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:07:07 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:07:07 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:07:07 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:07:07 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:07:07 [main] INFO  com.automation.pages.LoginPage - Entering login email: test@example.com
+2025-12-13 02:07:07 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:07:07 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:07:07 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //form[@action='/login']//button[contains(text(), 'Login')]
+2025-12-13 02:07:07 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with empty password
+2025-12-13 02:07:09 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:07:09 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:07:19 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:07:19 [main] INFO  com.automation.pages.LoginPage - Checking if login form is displayed
+2025-12-13 02:07:19 [main] INFO  com.automation.base.BasePage - Checking if element is present: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:07:19 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithEmptyPassword passed
+2025-12-13 02:07:19 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:07:19 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:07:19 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:07:19 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:07:19 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:07:21 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:07:21 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:07:21 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:07:21 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithSQLInjectionInEmail
+2025-12-13 02:07:21 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:07:21 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:07:29 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:07:29 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:07:29 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:07:29 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:07:29 [main] INFO  com.automation.pages.LoginPage - Performing login with email: ' OR '1'='1
+2025-12-13 02:07:29 [main] INFO  com.automation.pages.LoginPage - Entering login email: ' OR '1'='1
+2025-12-13 02:07:29 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:07:29 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:07:29 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='password']
+2025-12-13 02:07:29 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:07:29 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //form[@action='/login']//button[contains(text(), 'Login')]
+2025-12-13 02:07:29 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with SQL injection attempt in email
+2025-12-13 02:07:31 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:07:31 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:07:41 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:07:41 [main] INFO  com.automation.pages.LoginPage - Checking if login form is displayed
+2025-12-13 02:07:41 [main] INFO  com.automation.base.BasePage - Checking if element is present: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:07:41 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithSQLInjectionInEmail passed
+2025-12-13 02:07:41 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:07:41 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:07:41 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:07:41 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:07:41 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:07:43 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:07:43 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:07:43 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:07:43 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithSQLInjectionInPassword
+2025-12-13 02:07:43 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:07:43 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:07:52 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:07:52 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:07:52 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:07:52 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:07:52 [main] INFO  com.automation.pages.LoginPage - Performing login with email: test@example.com
+2025-12-13 02:07:52 [main] INFO  com.automation.pages.LoginPage - Entering login email: test@example.com
+2025-12-13 02:07:52 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:07:52 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:07:52 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='password']
+2025-12-13 02:07:52 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:07:52 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //form[@action='/login']//button[contains(text(), 'Login')]
+2025-12-13 02:07:55 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with SQL injection attempt in password
+2025-12-13 02:07:56 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:07:56 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:07:56 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithSQLInjectionInPassword passed
+2025-12-13 02:07:56 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:07:56 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:07:56 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:07:56 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:07:56 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:07:57 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:07:57 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:07:57 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:07:57 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithSpecialCharacters
+2025-12-13 02:07:57 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:07:57 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:08:00 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:08:00 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:08:00 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:08:01 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:08:01 [main] INFO  com.automation.pages.LoginPage - Performing login with email: test+<script>alert('XSS')</script>@example.com
+2025-12-13 02:08:01 [main] INFO  com.automation.pages.LoginPage - Entering login email: test+<script>alert('XSS')</script>@example.com
+2025-12-13 02:08:01 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:08:01 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:08:01 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='password']
+2025-12-13 02:08:01 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:08:01 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //form[@action='/login']//button[contains(text(), 'Login')]
+2025-12-13 02:08:01 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with special characters
+2025-12-13 02:08:03 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:08:03 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:08:13 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:08:13 [main] INFO  com.automation.pages.LoginPage - Checking if login form is displayed
+2025-12-13 02:08:13 [main] INFO  com.automation.base.BasePage - Checking if element is present: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:08:13 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithSpecialCharacters passed
+2025-12-13 02:08:13 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:08:13 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:08:13 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:08:13 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:08:13 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:08:14 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:08:14 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:08:14 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:08:14 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testNegativeLoginInvalidCredentials
+2025-12-13 02:08:14 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:08:14 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:08:17 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:08:18 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:08:18 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:08:18 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:08:18 [main] INFO  com.automation.pages.LoginPage - Performing login with email: invalid@example.com
+2025-12-13 02:08:18 [main] INFO  com.automation.pages.LoginPage - Entering login email: invalid@example.com
+2025-12-13 02:08:18 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:08:18 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:08:18 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='password']
+2025-12-13 02:08:18 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:08:18 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //form[@action='/login']//button[contains(text(), 'Login')]
+2025-12-13 02:08:18 [main] INFO  c.a.tests.AutomationExerciseTest - Login attempted with invalid credentials
+2025-12-13 02:08:20 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:08:20 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:08:20 [main] INFO  com.automation.pages.LoginPage - Getting login error message
+2025-12-13 02:08:20 [main] INFO  com.automation.base.BasePage - Waiting for element and getting text: By.xpath: //form[@action='/login']//p
+2025-12-13 02:08:20 [main] INFO  c.a.tests.AutomationExerciseTest - testNegativeLoginInvalidCredentials passed
+2025-12-13 02:08:20 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:08:20 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:08:20 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:08:20 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:08:20 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:08:21 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:08:21 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:08:21 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:08:21 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testPositiveLogin
+2025-12-13 02:08:21 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:08:21 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:08:25 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:08:25 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:08:25 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:08:25 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:08:25 [main] INFO  com.automation.pages.LoginPage - Performing login with email: test@example.com
+2025-12-13 02:08:25 [main] INFO  com.automation.pages.LoginPage - Entering login email: test@example.com
+2025-12-13 02:08:25 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:08:25 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:08:25 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='password']
+2025-12-13 02:08:25 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:08:25 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //form[@action='/login']//button[contains(text(), 'Login')]
+2025-12-13 02:08:34 [main] INFO  c.a.tests.AutomationExerciseTest - Login performed with valid credentials
+2025-12-13 02:08:36 [main] INFO  com.automation.pages.LoginPage - Checking if logout link is displayed
+2025-12-13 02:08:36 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //a[contains(text(), 'Logout')]
+2025-12-13 02:08:46 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //a[contains(text(), 'Logout')]
+2025-12-13 02:08:46 [main] INFO  com.automation.pages.LoginPage - Checking if account link is displayed
+2025-12-13 02:08:46 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //a[contains(text(), 'Account')]
+2025-12-13 02:08:56 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //a[contains(text(), 'Account')]
+2025-12-13 02:08:56 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:08:57 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:08:57 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:08:57 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:08:57 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:08:58 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:08:58 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:08:58 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:08:58 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testSuccessfulContactFormSubmission
+2025-12-13 02:08:58 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:08:58 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:09:05 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:09:05 [main] INFO  com.automation.pages.ContactPage - Checking if contact heading is displayed
+2025-12-13 02:09:05 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //h2[@class='title text-center']
+2025-12-13 02:09:05 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:09:05 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:09:05 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:09:05 [main] INFO  com.automation.pages.ContactPage - Filling and submitting contact form
+2025-12-13 02:09:05 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:09:05 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='name']
+2025-12-13 02:09:06 [main] INFO  com.automation.pages.ContactPage - Entering email: john@example.com
+2025-12-13 02:09:06 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='email']
+2025-12-13 02:09:06 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test Subject
+2025-12-13 02:09:06 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='subject']
+2025-12-13 02:09:06 [main] INFO  com.automation.pages.ContactPage - Entering message: This is a test message
+2025-12-13 02:09:06 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //textarea[@name='message']
+2025-12-13 02:09:06 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:09:06 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //input[@name='submit']
+2025-12-13 02:09:06 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:09:06 [main] INFO  c.a.tests.AutomationExerciseTest - Contact form submitted with valid data
+2025-12-13 02:09:08 [main] INFO  com.automation.pages.ContactPage - Checking if success message is displayed
+2025-12-13 02:09:08 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:09:18 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:09:18 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:09:19 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:10:14 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+2025-12-13 02:10:14 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:10:14 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:10:14 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:10:17 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:10:17 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:10:17 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:10:17 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithEmptyMessage
+2025-12-13 02:10:17 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:10:17 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:10:19 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:10:19 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:10:19 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:10:19 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:10:19 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:10:19 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='name']
+2025-12-13 02:10:20 [main] INFO  com.automation.pages.ContactPage - Entering email: john@example.com
+2025-12-13 02:10:20 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='email']
+2025-12-13 02:10:20 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test Subject
+2025-12-13 02:10:20 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='subject']
+2025-12-13 02:10:20 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:10:20 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //input[@name='submit']
+2025-12-13 02:10:20 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:10:20 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with empty message
+2025-12-13 02:10:22 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:10:22 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:10:22 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithEmptyMessage passed
+2025-12-13 02:10:22 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:10:22 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:10:22 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:10:22 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:10:22 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:10:23 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:10:23 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:10:23 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:10:23 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithEmptyName
+2025-12-13 02:10:23 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:10:23 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:10:26 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:10:26 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:10:26 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:10:26 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:10:26 [main] INFO  com.automation.pages.ContactPage - Entering email: test@example.com
+2025-12-13 02:10:26 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='email']
+2025-12-13 02:10:26 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test
+2025-12-13 02:10:26 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='subject']
+2025-12-13 02:10:26 [main] INFO  com.automation.pages.ContactPage - Entering message: Message
+2025-12-13 02:10:26 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //textarea[@name='message']
+2025-12-13 02:10:27 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:10:27 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //input[@name='submit']
+2025-12-13 02:10:27 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:10:27 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with empty name
+2025-12-13 02:10:28 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:10:28 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:10:28 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithEmptyName passed
+2025-12-13 02:10:28 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:10:29 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:10:29 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:10:29 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:10:29 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:10:30 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:10:30 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:10:30 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:10:30 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithInvalidEmail
+2025-12-13 02:10:30 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:10:30 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:10:55 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:10:55 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:10:55 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:10:55 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:10:55 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:10:55 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='name']
+2025-12-13 02:10:55 [main] INFO  com.automation.pages.ContactPage - Entering email: notanemail
+2025-12-13 02:10:55 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='email']
+2025-12-13 02:10:55 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test
+2025-12-13 02:10:55 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='subject']
+2025-12-13 02:10:55 [main] INFO  com.automation.pages.ContactPage - Entering message: Message
+2025-12-13 02:10:55 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //textarea[@name='message']
+2025-12-13 02:10:55 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:10:55 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //input[@name='submit']
+2025-12-13 02:10:55 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:11:06 [main] WARN  com.automation.pages.ContactPage - No alert found after form submission
+2025-12-13 02:11:06 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with invalid email format
+2025-12-13 02:11:07 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:11:07 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:11:07 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithInvalidEmail passed
+2025-12-13 02:11:07 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:11:08 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:11:08 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:11:08 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:11:08 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:11:09 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:11:09 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:11:09 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:11:09 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithLongText
+2025-12-13 02:11:09 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:11:09 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:11:12 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:11:12 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:11:12 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:11:12 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:11:12 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:11:12 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='name']
+2025-12-13 02:11:12 [main] INFO  com.automation.pages.ContactPage - Entering email: john@example.com
+2025-12-13 02:11:12 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='email']
+2025-12-13 02:11:12 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test Subject
+2025-12-13 02:11:12 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='subject']
+2025-12-13 02:11:13 [main] INFO  com.automation.pages.ContactPage - Entering message: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+2025-12-13 02:11:13 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //textarea[@name='message']
+2025-12-13 02:11:24 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:11:24 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //input[@name='submit']
+2025-12-13 02:11:25 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:11:25 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with long text input
+2025-12-13 02:11:27 [main] INFO  com.automation.pages.ContactPage - Checking if success message is displayed
+2025-12-13 02:11:27 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:11:37 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:11:37 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:11:37 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:11:37 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithLongText passed
+2025-12-13 02:11:37 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:11:37 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:11:37 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:11:37 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:11:37 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:11:38 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:11:38 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:11:38 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:11:38 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithSpecialCharacters
+2025-12-13 02:11:38 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:11:38 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:11:41 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:11:41 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:11:41 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:11:41 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:11:41 [main] INFO  com.automation.pages.ContactPage - Filling and submitting contact form
+2025-12-13 02:11:41 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:11:41 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='name']
+2025-12-13 02:11:41 [main] INFO  com.automation.pages.ContactPage - Entering email: john@example.com
+2025-12-13 02:11:41 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='email']
+2025-12-13 02:11:41 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test Subject
+2025-12-13 02:11:41 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='subject']
+2025-12-13 02:11:41 [main] INFO  com.automation.pages.ContactPage - Entering message: Test message with special chars: <>&"'`!@#$%^&*()
+2025-12-13 02:11:41 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //textarea[@name='message']
+2025-12-13 02:11:42 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:11:42 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //input[@name='submit']
+2025-12-13 02:11:42 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:11:42 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with special characters
+2025-12-13 02:11:44 [main] INFO  com.automation.pages.ContactPage - Checking if success message is displayed
+2025-12-13 02:11:44 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:11:54 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:11:54 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:11:54 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:11:54 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithSpecialCharacters passed
+2025-12-13 02:11:54 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:11:55 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:11:55 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:11:55 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:11:55 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:11:56 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:11:56 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:11:56 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:11:56 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactPageNavigation
+2025-12-13 02:11:56 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:11:56 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:12:02 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:12:02 [main] INFO  com.automation.pages.ContactPage - Checking if contact heading is displayed
+2025-12-13 02:12:02 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //h2[@class='title text-center']
+2025-12-13 02:12:02 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:12:02 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:12:02 [main] INFO  com.automation.pages.ContactPage - Getting current URL
+2025-12-13 02:12:02 [main] INFO  com.automation.base.BasePage - Getting current URL
+2025-12-13 02:12:02 [main] INFO  c.a.tests.AutomationExerciseTest - testContactPageNavigation passed
+2025-12-13 02:12:02 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:12:03 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:12:03 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:12:03 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:12:03 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:12:04 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:12:04 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:12:04 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:12:04 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginThenContactForm
+2025-12-13 02:12:04 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:12:04 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:12:06 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:12:06 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:12:06 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:12:06 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:12:06 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:12:06 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:12:07 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:12:07 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:12:07 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:12:07 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:12:07 [main] INFO  com.automation.pages.ContactPage - Filling and submitting contact form
+2025-12-13 02:12:07 [main] INFO  com.automation.pages.ContactPage - Entering name: Jane Smith
+2025-12-13 02:12:07 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='name']
+2025-12-13 02:12:07 [main] INFO  com.automation.pages.ContactPage - Entering email: jane@example.com
+2025-12-13 02:12:07 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='email']
+2025-12-13 02:12:08 [main] INFO  com.automation.pages.ContactPage - Entering subject: Inquiry
+2025-12-13 02:12:08 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='subject']
+2025-12-13 02:12:08 [main] INFO  com.automation.pages.ContactPage - Entering message: I have a question about your services
+2025-12-13 02:12:08 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //textarea[@name='message']
+2025-12-13 02:12:08 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:12:08 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //input[@name='submit']
+2025-12-13 02:12:08 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:12:08 [main] INFO  c.a.tests.AutomationExerciseTest - Contact form submitted
+2025-12-13 02:12:10 [main] INFO  com.automation.pages.ContactPage - Checking if success message is displayed
+2025-12-13 02:12:10 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:12:20 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:12:20 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:12:20 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:12:20 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginThenContactForm passed
+2025-12-13 02:12:20 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:12:21 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:12:21 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:12:21 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:12:21 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:12:22 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:12:22 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:12:22 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:12:22 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithEmptyEmail
+2025-12-13 02:12:22 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:12:22 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:12:26 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:12:26 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:12:26 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:12:26 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:12:26 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:12:26 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='password']
+2025-12-13 02:12:27 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:12:27 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //form[@action='/login']//button[contains(text(), 'Login')]
+2025-12-13 02:12:27 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with empty email
+2025-12-13 02:12:28 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:12:28 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:12:38 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:12:38 [main] INFO  com.automation.pages.LoginPage - Checking if login form is displayed
+2025-12-13 02:12:38 [main] INFO  com.automation.base.BasePage - Checking if element is present: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:12:38 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithEmptyEmail passed
+2025-12-13 02:12:38 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:12:39 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:12:39 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:12:39 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:12:39 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:12:40 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:12:40 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:12:40 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:12:40 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithEmptyPassword
+2025-12-13 02:12:40 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:12:40 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:12:44 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:12:44 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:12:44 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:12:44 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:12:44 [main] INFO  com.automation.pages.LoginPage - Entering login email: test@example.com
+2025-12-13 02:12:44 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:12:45 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:12:45 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //form[@action='/login']//button[contains(text(), 'Login')]
+2025-12-13 02:12:45 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with empty password
+2025-12-13 02:12:46 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:12:46 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:12:56 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:12:56 [main] INFO  com.automation.pages.LoginPage - Checking if login form is displayed
+2025-12-13 02:12:56 [main] INFO  com.automation.base.BasePage - Checking if element is present: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:12:56 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithEmptyPassword passed
+2025-12-13 02:12:56 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:12:57 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:12:57 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:12:57 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:12:57 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:12:58 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:12:58 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:12:58 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:12:58 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithSQLInjectionInEmail
+2025-12-13 02:12:58 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:12:58 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:13:03 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:13:03 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:13:03 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:13:04 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:13:04 [main] INFO  com.automation.pages.LoginPage - Performing login with email: ' OR '1'='1
+2025-12-13 02:13:04 [main] INFO  com.automation.pages.LoginPage - Entering login email: ' OR '1'='1
+2025-12-13 02:13:04 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:13:04 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:13:04 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='password']
+2025-12-13 02:13:04 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:13:04 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //form[@action='/login']//button[contains(text(), 'Login')]
+2025-12-13 02:13:04 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with SQL injection attempt in email
+2025-12-13 02:13:06 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:13:06 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:13:16 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:13:16 [main] INFO  com.automation.pages.LoginPage - Checking if login form is displayed
+2025-12-13 02:13:16 [main] INFO  com.automation.base.BasePage - Checking if element is present: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:13:16 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithSQLInjectionInEmail passed
+2025-12-13 02:13:16 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:13:16 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:13:16 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:13:16 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:13:16 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:13:17 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:13:17 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:13:17 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:13:17 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithSQLInjectionInPassword
+2025-12-13 02:13:17 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:13:17 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:13:19 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:13:19 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:13:19 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:13:19 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:13:19 [main] INFO  com.automation.pages.LoginPage - Performing login with email: test@example.com
+2025-12-13 02:13:19 [main] INFO  com.automation.pages.LoginPage - Entering login email: test@example.com
+2025-12-13 02:13:19 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:13:20 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:13:20 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='password']
+2025-12-13 02:13:20 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:13:20 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //form[@action='/login']//button[contains(text(), 'Login')]
+2025-12-13 02:13:20 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with SQL injection attempt in password
+2025-12-13 02:13:22 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:13:22 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:13:22 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithSQLInjectionInPassword passed
+2025-12-13 02:13:22 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:13:22 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:13:22 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:13:22 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:13:22 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:13:23 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:13:23 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:13:23 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:13:23 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithSpecialCharacters
+2025-12-13 02:13:23 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:13:23 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:13:28 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:13:28 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:13:28 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:13:28 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:13:28 [main] INFO  com.automation.pages.LoginPage - Performing login with email: test+<script>alert('XSS')</script>@example.com
+2025-12-13 02:13:28 [main] INFO  com.automation.pages.LoginPage - Entering login email: test+<script>alert('XSS')</script>@example.com
+2025-12-13 02:13:28 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:13:28 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:13:28 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='password']
+2025-12-13 02:13:28 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:13:28 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //form[@action='/login']//button[contains(text(), 'Login')]
+2025-12-13 02:13:29 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with special characters
+2025-12-13 02:13:30 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:13:30 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:13:40 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:13:40 [main] INFO  com.automation.pages.LoginPage - Checking if login form is displayed
+2025-12-13 02:13:40 [main] INFO  com.automation.base.BasePage - Checking if element is present: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:13:40 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithSpecialCharacters passed
+2025-12-13 02:13:40 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:13:41 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:13:41 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:13:41 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:13:41 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:13:42 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:13:42 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:13:42 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:13:42 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testNegativeLoginInvalidCredentials
+2025-12-13 02:13:42 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:13:42 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:13:44 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:13:44 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:13:44 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:13:44 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:13:44 [main] INFO  com.automation.pages.LoginPage - Performing login with email: invalid@example.com
+2025-12-13 02:13:44 [main] INFO  com.automation.pages.LoginPage - Entering login email: invalid@example.com
+2025-12-13 02:13:44 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:13:44 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:13:44 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='password']
+2025-12-13 02:13:44 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:13:44 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //form[@action='/login']//button[contains(text(), 'Login')]
+2025-12-13 02:13:45 [main] INFO  c.a.tests.AutomationExerciseTest - Login attempted with invalid credentials
+2025-12-13 02:13:46 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:13:46 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form[@action='/login']//p
+2025-12-13 02:13:46 [main] INFO  com.automation.pages.LoginPage - Getting login error message
+2025-12-13 02:13:46 [main] INFO  com.automation.base.BasePage - Waiting for element and getting text: By.xpath: //form[@action='/login']//p
+2025-12-13 02:13:46 [main] INFO  c.a.tests.AutomationExerciseTest - testNegativeLoginInvalidCredentials passed
+2025-12-13 02:13:46 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:13:47 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:13:47 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:13:47 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:13:47 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:13:48 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:13:48 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:13:48 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:13:48 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testPositiveLogin
+2025-12-13 02:13:48 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:13:48 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:13:53 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:13:53 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:13:53 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='login-form']//h2
+2025-12-13 02:13:53 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:13:53 [main] INFO  com.automation.pages.LoginPage - Performing login with email: test@example.com
+2025-12-13 02:13:53 [main] INFO  com.automation.pages.LoginPage - Entering login email: test@example.com
+2025-12-13 02:13:53 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='email']
+2025-12-13 02:13:54 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:13:54 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //form[@action='/login']//input[@name='password']
+2025-12-13 02:13:54 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:13:54 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //form[@action='/login']//button[contains(text(), 'Login')]
+2025-12-13 02:13:55 [main] INFO  c.a.tests.AutomationExerciseTest - Login performed with valid credentials
+2025-12-13 02:13:57 [main] INFO  com.automation.pages.LoginPage - Checking if logout link is displayed
+2025-12-13 02:13:57 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //a[contains(text(), 'Logout')]
+2025-12-13 02:14:07 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //a[contains(text(), 'Logout')]
+2025-12-13 02:14:07 [main] INFO  com.automation.pages.LoginPage - Checking if account link is displayed
+2025-12-13 02:14:07 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //a[contains(text(), 'Account')]
+2025-12-13 02:14:18 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //a[contains(text(), 'Account')]
+2025-12-13 02:14:18 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:14:18 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:14:18 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:14:18 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:14:18 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:14:19 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:14:19 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:14:19 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:14:19 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testSuccessfulContactFormSubmission
+2025-12-13 02:14:19 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:14:19 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:14:33 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:14:33 [main] INFO  com.automation.pages.ContactPage - Checking if contact heading is displayed
+2025-12-13 02:14:33 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //h2[@class='title text-center']
+2025-12-13 02:14:33 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:14:33 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='contact-form']
+2025-12-13 02:14:33 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:14:33 [main] INFO  com.automation.pages.ContactPage - Filling and submitting contact form
+2025-12-13 02:14:33 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:14:33 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='name']
+2025-12-13 02:14:33 [main] INFO  com.automation.pages.ContactPage - Entering email: john@example.com
+2025-12-13 02:14:33 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='email']
+2025-12-13 02:14:34 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test Subject
+2025-12-13 02:14:34 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //input[@name='subject']
+2025-12-13 02:14:34 [main] INFO  com.automation.pages.ContactPage - Entering message: This is a test message
+2025-12-13 02:14:34 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.xpath: //textarea[@name='message']
+2025-12-13 02:14:34 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:14:34 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //input[@name='submit']
+2025-12-13 02:14:34 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:14:34 [main] INFO  c.a.tests.AutomationExerciseTest - Contact form submitted with valid data
+2025-12-13 02:14:36 [main] INFO  com.automation.pages.ContactPage - Checking if success message is displayed
+2025-12-13 02:14:36 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:14:46 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //div[@class='alert-success']
+2025-12-13 02:14:46 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:14:46 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:21:08 [main] INFO  org.testng.internal.Utils - [XmlSuite] [WARN] 'parallel' value 'false' is no longer valid, defaulting to 'none'.
+2025-12-13 02:21:08 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:21:08 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:21:08 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:21:10 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:21:10 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:21:10 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:21:10 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithEmptyMessage
+2025-12-13 02:21:10 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:21:10 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:21:25 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:21:25 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:21:25 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form | //div[@class='contact-form']
+2025-12-13 02:21:25 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:21:25 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:21:25 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: name
+2025-12-13 02:21:25 [main] INFO  com.automation.pages.ContactPage - Entering email: john@example.com
+2025-12-13 02:21:25 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: email
+2025-12-13 02:21:25 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test Subject
+2025-12-13 02:21:25 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: subject
+2025-12-13 02:21:26 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:21:26 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.name: submit
+2025-12-13 02:21:26 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:21:26 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with empty message
+2025-12-13 02:21:27 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:21:27 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form | //div[@class='contact-form']
+2025-12-13 02:21:27 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithEmptyMessage passed
+2025-12-13 02:21:27 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:21:28 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:21:28 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:21:28 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:21:28 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:21:29 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:21:29 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:21:29 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:21:29 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithEmptyName
+2025-12-13 02:21:29 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:21:29 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:21:31 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:21:31 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:21:31 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form | //div[@class='contact-form']
+2025-12-13 02:21:31 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:21:31 [main] INFO  com.automation.pages.ContactPage - Entering email: test@example.com
+2025-12-13 02:21:31 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: email
+2025-12-13 02:21:31 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test
+2025-12-13 02:21:31 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: subject
+2025-12-13 02:21:32 [main] INFO  com.automation.pages.ContactPage - Entering message: Message
+2025-12-13 02:21:32 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: message
+2025-12-13 02:21:32 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:21:32 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.name: submit
+2025-12-13 02:21:32 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:21:32 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with empty name
+2025-12-13 02:21:33 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:21:33 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form | //div[@class='contact-form']
+2025-12-13 02:21:34 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithEmptyName passed
+2025-12-13 02:21:34 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:21:34 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:21:34 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:21:34 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:21:34 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:21:35 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:21:35 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:21:35 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:21:35 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithInvalidEmail
+2025-12-13 02:21:35 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:21:35 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:21:37 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:21:37 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:21:37 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form | //div[@class='contact-form']
+2025-12-13 02:21:37 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:21:37 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:21:37 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: name
+2025-12-13 02:21:37 [main] INFO  com.automation.pages.ContactPage - Entering email: notanemail
+2025-12-13 02:21:37 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: email
+2025-12-13 02:21:37 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test
+2025-12-13 02:21:37 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: subject
+2025-12-13 02:21:38 [main] INFO  com.automation.pages.ContactPage - Entering message: Message
+2025-12-13 02:21:38 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: message
+2025-12-13 02:21:38 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:21:38 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.name: submit
+2025-12-13 02:21:38 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:21:49 [main] WARN  com.automation.pages.ContactPage - No alert found after form submission
+2025-12-13 02:21:49 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with invalid email format
+2025-12-13 02:21:50 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:21:50 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form | //div[@class='contact-form']
+2025-12-13 02:21:50 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithInvalidEmail passed
+2025-12-13 02:21:50 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:21:51 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:21:51 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:21:51 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:21:51 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:21:52 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:21:52 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:21:52 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:21:52 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithLongText
+2025-12-13 02:21:52 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:21:52 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:21:54 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:21:54 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:21:54 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form | //div[@class='contact-form']
+2025-12-13 02:21:54 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:21:54 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:21:54 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: name
+2025-12-13 02:21:54 [main] INFO  com.automation.pages.ContactPage - Entering email: john@example.com
+2025-12-13 02:21:54 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: email
+2025-12-13 02:21:54 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test Subject
+2025-12-13 02:21:54 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: subject
+2025-12-13 02:21:54 [main] INFO  com.automation.pages.ContactPage - Entering message: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+2025-12-13 02:21:54 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: message
+2025-12-13 02:22:07 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:22:07 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.name: submit
+2025-12-13 02:22:07 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:22:07 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with long text input
+2025-12-13 02:22:09 [main] INFO  com.automation.pages.ContactPage - Checking if success message is displayed
+2025-12-13 02:22:09 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[contains(@class, 'alert')] | //div[@class='alert alert-success']
+2025-12-13 02:22:09 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithLongText passed
+2025-12-13 02:22:09 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:22:09 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:22:09 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:22:09 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:22:09 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:22:10 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:22:10 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:22:10 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:22:10 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactFormWithSpecialCharacters
+2025-12-13 02:22:10 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:22:10 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:22:25 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:22:25 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:22:25 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form | //div[@class='contact-form']
+2025-12-13 02:22:25 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:22:25 [main] INFO  com.automation.pages.ContactPage - Filling and submitting contact form
+2025-12-13 02:22:25 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:22:25 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: name
+2025-12-13 02:22:25 [main] INFO  com.automation.pages.ContactPage - Entering email: john@example.com
+2025-12-13 02:22:25 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: email
+2025-12-13 02:22:25 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test Subject
+2025-12-13 02:22:25 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: subject
+2025-12-13 02:22:25 [main] INFO  com.automation.pages.ContactPage - Entering message: Test message with special chars: <>&"'`!@#$%^&*()
+2025-12-13 02:22:25 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: message
+2025-12-13 02:22:26 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:22:26 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.name: submit
+2025-12-13 02:22:26 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:22:26 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with special characters
+2025-12-13 02:22:28 [main] INFO  com.automation.pages.ContactPage - Checking if success message is displayed
+2025-12-13 02:22:28 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[contains(@class, 'alert')] | //div[@class='alert alert-success']
+2025-12-13 02:22:28 [main] INFO  c.a.tests.AutomationExerciseTest - testContactFormWithSpecialCharacters passed
+2025-12-13 02:22:28 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:22:28 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:22:28 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:22:28 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:22:28 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:22:29 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:22:29 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:22:29 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:22:29 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testContactPageNavigation
+2025-12-13 02:22:29 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:22:29 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:22:31 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:22:31 [main] INFO  com.automation.pages.ContactPage - Checking if contact heading is displayed
+2025-12-13 02:22:31 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //h2 | //h2[@class='title text-center']
+2025-12-13 02:22:31 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:22:31 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form | //div[@class='contact-form']
+2025-12-13 02:22:31 [main] INFO  com.automation.pages.ContactPage - Getting current URL
+2025-12-13 02:22:31 [main] INFO  com.automation.base.BasePage - Getting current URL
+2025-12-13 02:22:31 [main] INFO  c.a.tests.AutomationExerciseTest - testContactPageNavigation passed
+2025-12-13 02:22:31 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:22:32 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:22:32 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:22:32 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:22:32 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:22:33 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:22:33 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:22:33 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:22:33 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginThenContactForm
+2025-12-13 02:22:33 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:22:33 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:22:35 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:22:35 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:22:35 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //h2
+2025-12-13 02:22:35 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:22:35 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:22:35 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:22:39 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:22:39 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:22:39 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form | //div[@class='contact-form']
+2025-12-13 02:22:39 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:22:39 [main] INFO  com.automation.pages.ContactPage - Filling and submitting contact form
+2025-12-13 02:22:39 [main] INFO  com.automation.pages.ContactPage - Entering name: Jane Smith
+2025-12-13 02:22:39 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: name
+2025-12-13 02:22:39 [main] INFO  com.automation.pages.ContactPage - Entering email: jane@example.com
+2025-12-13 02:22:39 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: email
+2025-12-13 02:22:39 [main] INFO  com.automation.pages.ContactPage - Entering subject: Inquiry
+2025-12-13 02:22:39 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: subject
+2025-12-13 02:22:39 [main] INFO  com.automation.pages.ContactPage - Entering message: I have a question about your services
+2025-12-13 02:22:39 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: message
+2025-12-13 02:22:40 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:22:40 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.name: submit
+2025-12-13 02:22:40 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:22:40 [main] INFO  c.a.tests.AutomationExerciseTest - Contact form submitted
+2025-12-13 02:22:42 [main] INFO  com.automation.pages.ContactPage - Checking if success message is displayed
+2025-12-13 02:22:42 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[contains(@class, 'alert')] | //div[@class='alert alert-success']
+2025-12-13 02:22:42 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginThenContactForm passed
+2025-12-13 02:22:42 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:22:42 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:22:42 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:22:42 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:22:42 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:22:43 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:22:43 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:22:43 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:22:43 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithEmptyEmail
+2025-12-13 02:22:43 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:22:43 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:22:45 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:22:45 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:22:45 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //h2
+2025-12-13 02:22:45 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:22:45 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:22:45 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: password
+2025-12-13 02:22:45 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:22:45 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //button[contains(text(), 'Login') or contains(text(), 'login')]
+2025-12-13 02:22:46 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with empty email
+2025-12-13 02:22:47 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:22:47 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //p[contains(text(), 'Your email or password is incorrect')] | //div[contains(@class, 'alert')] | //span[@class='help-block']
+2025-12-13 02:22:57 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //p[contains(text(), 'Your email or password is incorrect')] | //div[contains(@class, 'alert')] | //span[@class='help-block']
+2025-12-13 02:22:57 [main] INFO  com.automation.pages.LoginPage - Checking if login form is displayed
+2025-12-13 02:22:57 [main] INFO  com.automation.base.BasePage - Checking if element is present: By.name: email
+2025-12-13 02:22:57 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithEmptyEmail passed
+2025-12-13 02:22:57 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:22:58 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:22:58 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:22:58 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:22:58 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:22:59 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:22:59 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:22:59 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:22:59 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithEmptyPassword
+2025-12-13 02:22:59 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:22:59 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:23:02 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:23:02 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:23:02 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //h2
+2025-12-13 02:23:02 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:23:02 [main] INFO  com.automation.pages.LoginPage - Entering login email: test@example.com
+2025-12-13 02:23:02 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: email
+2025-12-13 02:23:02 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:23:02 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //button[contains(text(), 'Login') or contains(text(), 'login')]
+2025-12-13 02:23:02 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with empty password
+2025-12-13 02:23:04 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:23:04 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //p[contains(text(), 'Your email or password is incorrect')] | //div[contains(@class, 'alert')] | //span[@class='help-block']
+2025-12-13 02:23:14 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //p[contains(text(), 'Your email or password is incorrect')] | //div[contains(@class, 'alert')] | //span[@class='help-block']
+2025-12-13 02:23:14 [main] INFO  com.automation.pages.LoginPage - Checking if login form is displayed
+2025-12-13 02:23:14 [main] INFO  com.automation.base.BasePage - Checking if element is present: By.name: email
+2025-12-13 02:23:14 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithEmptyPassword passed
+2025-12-13 02:23:14 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:23:14 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:23:14 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:23:14 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:23:14 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:23:15 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:23:15 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:23:15 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:23:15 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithSQLInjectionInEmail
+2025-12-13 02:23:15 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:23:15 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:23:18 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:23:18 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:23:18 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //h2
+2025-12-13 02:23:18 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:23:18 [main] INFO  com.automation.pages.LoginPage - Performing login with email: ' OR '1'='1
+2025-12-13 02:23:18 [main] INFO  com.automation.pages.LoginPage - Entering login email: ' OR '1'='1
+2025-12-13 02:23:18 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: email
+2025-12-13 02:23:18 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:23:18 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: password
+2025-12-13 02:23:18 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:23:18 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //button[contains(text(), 'Login') or contains(text(), 'login')]
+2025-12-13 02:23:19 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with SQL injection attempt in email
+2025-12-13 02:23:20 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:23:20 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //p[contains(text(), 'Your email or password is incorrect')] | //div[contains(@class, 'alert')] | //span[@class='help-block']
+2025-12-13 02:23:30 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //p[contains(text(), 'Your email or password is incorrect')] | //div[contains(@class, 'alert')] | //span[@class='help-block']
+2025-12-13 02:23:30 [main] INFO  com.automation.pages.LoginPage - Checking if login form is displayed
+2025-12-13 02:23:30 [main] INFO  com.automation.base.BasePage - Checking if element is present: By.name: email
+2025-12-13 02:23:30 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithSQLInjectionInEmail passed
+2025-12-13 02:23:30 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:23:31 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:23:31 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:23:31 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:23:31 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:23:32 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:23:32 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:23:32 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:23:32 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithSQLInjectionInPassword
+2025-12-13 02:23:32 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:23:32 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:23:34 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:23:34 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:23:34 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //h2
+2025-12-13 02:23:34 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:23:34 [main] INFO  com.automation.pages.LoginPage - Performing login with email: test@example.com
+2025-12-13 02:23:34 [main] INFO  com.automation.pages.LoginPage - Entering login email: test@example.com
+2025-12-13 02:23:34 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: email
+2025-12-13 02:23:34 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:23:34 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: password
+2025-12-13 02:23:34 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:23:34 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //button[contains(text(), 'Login') or contains(text(), 'login')]
+2025-12-13 02:23:36 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with SQL injection attempt in password
+2025-12-13 02:23:38 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:23:38 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //p[contains(text(), 'Your email or password is incorrect')] | //div[contains(@class, 'alert')] | //span[@class='help-block']
+2025-12-13 02:23:38 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithSQLInjectionInPassword passed
+2025-12-13 02:23:38 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:23:38 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:23:38 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:23:38 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:23:38 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:23:39 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:23:39 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:23:39 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:23:39 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testLoginWithSpecialCharacters
+2025-12-13 02:23:39 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:23:39 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:23:41 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:23:41 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:23:41 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //h2
+2025-12-13 02:23:41 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:23:41 [main] INFO  com.automation.pages.LoginPage - Performing login with email: test+<script>alert('XSS')</script>@example.com
+2025-12-13 02:23:41 [main] INFO  com.automation.pages.LoginPage - Entering login email: test+<script>alert('XSS')</script>@example.com
+2025-12-13 02:23:41 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: email
+2025-12-13 02:23:41 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:23:41 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: password
+2025-12-13 02:23:42 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:23:42 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //button[contains(text(), 'Login') or contains(text(), 'login')]
+2025-12-13 02:23:42 [main] INFO  c.a.tests.AutomationExerciseTest - Submitted form with special characters
+2025-12-13 02:23:43 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:23:43 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //p[contains(text(), 'Your email or password is incorrect')] | //div[contains(@class, 'alert')] | //span[@class='help-block']
+2025-12-13 02:23:54 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //p[contains(text(), 'Your email or password is incorrect')] | //div[contains(@class, 'alert')] | //span[@class='help-block']
+2025-12-13 02:23:54 [main] INFO  com.automation.pages.LoginPage - Checking if login form is displayed
+2025-12-13 02:23:54 [main] INFO  com.automation.base.BasePage - Checking if element is present: By.name: email
+2025-12-13 02:23:54 [main] INFO  c.a.tests.AutomationExerciseTest - testLoginWithSpecialCharacters passed
+2025-12-13 02:23:54 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:23:54 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:23:54 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:23:54 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:23:54 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:23:55 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:23:55 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:23:55 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:23:55 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testNegativeLoginInvalidCredentials
+2025-12-13 02:23:55 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:23:55 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:23:57 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:23:57 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:23:57 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //h2
+2025-12-13 02:23:57 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:23:57 [main] INFO  com.automation.pages.LoginPage - Performing login with email: invalid@example.com
+2025-12-13 02:23:57 [main] INFO  com.automation.pages.LoginPage - Entering login email: invalid@example.com
+2025-12-13 02:23:57 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: email
+2025-12-13 02:23:57 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:23:57 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: password
+2025-12-13 02:23:57 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:23:57 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //button[contains(text(), 'Login') or contains(text(), 'login')]
+2025-12-13 02:23:58 [main] INFO  c.a.tests.AutomationExerciseTest - Login attempted with invalid credentials
+2025-12-13 02:24:00 [main] INFO  com.automation.pages.LoginPage - Checking if login error message is displayed
+2025-12-13 02:24:00 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //p[contains(text(), 'Your email or password is incorrect')] | //div[contains(@class, 'alert')] | //span[@class='help-block']
+2025-12-13 02:24:00 [main] INFO  com.automation.pages.LoginPage - Getting login error message
+2025-12-13 02:24:00 [main] INFO  com.automation.base.BasePage - Waiting for element and getting text: By.xpath: //p[contains(text(), 'Your email or password is incorrect')] | //div[contains(@class, 'alert')] | //span[@class='help-block']
+2025-12-13 02:24:00 [main] INFO  c.a.tests.AutomationExerciseTest - testNegativeLoginInvalidCredentials passed
+2025-12-13 02:24:00 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:24:00 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:24:00 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:24:00 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:24:00 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:24:01 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:24:01 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:24:01 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:24:01 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testPositiveLogin
+2025-12-13 02:24:01 [main] INFO  com.automation.pages.LoginPage - Navigating to login page: https://automationexercise.com/login
+2025-12-13 02:24:01 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/login
+2025-12-13 02:24:03 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:24:03 [main] INFO  com.automation.pages.LoginPage - Checking if login heading is displayed
+2025-12-13 02:24:03 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //h2
+2025-12-13 02:24:04 [main] INFO  c.a.tests.AutomationExerciseTest - Login page loaded successfully
+2025-12-13 02:24:04 [main] INFO  com.automation.pages.LoginPage - Performing login with email: test@example.com
+2025-12-13 02:24:04 [main] INFO  com.automation.pages.LoginPage - Entering login email: test@example.com
+2025-12-13 02:24:04 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: email
+2025-12-13 02:24:04 [main] INFO  com.automation.pages.LoginPage - Entering login password
+2025-12-13 02:24:04 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: password
+2025-12-13 02:24:04 [main] INFO  com.automation.pages.LoginPage - Clicking login button
+2025-12-13 02:24:04 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.xpath: //button[contains(text(), 'Login') or contains(text(), 'login')]
+2025-12-13 02:24:05 [main] INFO  c.a.tests.AutomationExerciseTest - Login performed with valid credentials
+2025-12-13 02:24:08 [main] INFO  com.automation.pages.LoginPage - Checking if logout link is displayed
+2025-12-13 02:24:08 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //a[contains(text(), 'Logout') or contains(text(), 'logout')]
+2025-12-13 02:24:19 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //a[contains(text(), 'Logout') or contains(text(), 'logout')]
+2025-12-13 02:24:19 [main] INFO  com.automation.pages.LoginPage - Checking if account link is displayed
+2025-12-13 02:24:19 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //a[contains(text(), 'Account') or contains(text(), ' account ')]
+2025-12-13 02:24:29 [main] WARN  com.automation.base.BasePage - Element not displayed: By.xpath: //a[contains(text(), 'Account') or contains(text(), ' account ')]
+2025-12-13 02:24:29 [main] INFO  com.automation.pages.LoginPage - Getting current URL
+2025-12-13 02:24:29 [main] INFO  com.automation.base.BasePage - Getting current URL
+2025-12-13 02:24:29 [main] INFO  com.automation.pages.LoginPage - Getting current URL
+2025-12-13 02:24:29 [main] INFO  com.automation.base.BasePage - Getting current URL
+2025-12-13 02:24:29 [main] INFO  com.automation.pages.LoginPage - Getting current URL
+2025-12-13 02:24:29 [main] INFO  com.automation.base.BasePage - Getting current URL
+2025-12-13 02:24:29 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:24:29 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully
+2025-12-13 02:24:29 [main] INFO  c.a.tests.AutomationExerciseTest - Setting up WebDriver and page objects
+2025-12-13 02:24:29 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Using chromedriver 143.0.7499.42 (resolved driver for Chrome 143)
+2025-12-13 02:24:29 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager - Exporting webdriver.chrome.driver as C:\Users\Hp\.cache\selenium\chromedriver\win64\143.0.7499.42\chromedriver.exe
+2025-12-13 02:24:30 [main] INFO  com.automation.pages.LoginPage - Initializing LoginPage
+2025-12-13 02:24:30 [main] INFO  com.automation.pages.ContactPage - Initializing ContactPage
+2025-12-13 02:24:30 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver and page objects initialized successfully
+2025-12-13 02:24:30 [main] INFO  c.a.tests.AutomationExerciseTest - Starting testSuccessfulContactFormSubmission
+2025-12-13 02:24:30 [main] INFO  com.automation.pages.ContactPage - Navigating to contact page: https://automationexercise.com/contact_us
+2025-12-13 02:24:30 [main] INFO  com.automation.base.BasePage - Navigating to URL: https://automationexercise.com/contact_us
+2025-12-13 02:24:35 [main] INFO  com.automation.base.BasePage - Waiting for page load
+2025-12-13 02:24:35 [main] INFO  com.automation.pages.ContactPage - Checking if contact heading is displayed
+2025-12-13 02:24:35 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //h2 | //h2[@class='title text-center']
+2025-12-13 02:24:35 [main] INFO  com.automation.pages.ContactPage - Checking if contact form is displayed
+2025-12-13 02:24:35 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //form | //div[@class='contact-form']
+2025-12-13 02:24:35 [main] INFO  c.a.tests.AutomationExerciseTest - Contact page loaded successfully
+2025-12-13 02:24:35 [main] INFO  com.automation.pages.ContactPage - Filling and submitting contact form
+2025-12-13 02:24:35 [main] INFO  com.automation.pages.ContactPage - Entering name: John Doe
+2025-12-13 02:24:35 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: name
+2025-12-13 02:24:35 [main] INFO  com.automation.pages.ContactPage - Entering email: john@example.com
+2025-12-13 02:24:35 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: email
+2025-12-13 02:24:36 [main] INFO  com.automation.pages.ContactPage - Entering subject: Test Subject
+2025-12-13 02:24:36 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: subject
+2025-12-13 02:24:36 [main] INFO  com.automation.pages.ContactPage - Entering message: This is a test message
+2025-12-13 02:24:36 [main] INFO  com.automation.base.BasePage - Waiting for element and sending keys: By.name: message
+2025-12-13 02:24:36 [main] INFO  com.automation.pages.ContactPage - Submitting contact form
+2025-12-13 02:24:36 [main] INFO  com.automation.base.BasePage - Waiting for element to be clickable and clicking: By.name: submit
+2025-12-13 02:24:36 [main] INFO  com.automation.base.BasePage - Accepting alert
+2025-12-13 02:24:36 [main] INFO  c.a.tests.AutomationExerciseTest - Contact form submitted with valid data
+2025-12-13 02:24:39 [main] INFO  com.automation.pages.ContactPage - Checking if success message is displayed
+2025-12-13 02:24:39 [main] INFO  com.automation.base.BasePage - Checking if element is displayed: By.xpath: //div[contains(@class, 'alert')] | //div[@class='alert alert-success']
+2025-12-13 02:24:39 [main] INFO  com.automation.pages.ContactPage - Getting current URL
+2025-12-13 02:24:39 [main] INFO  com.automation.base.BasePage - Getting current URL
+2025-12-13 02:24:39 [main] INFO  c.a.tests.AutomationExerciseTest - testSuccessfulContactFormSubmission passed
+2025-12-13 02:24:39 [main] INFO  c.a.tests.AutomationExerciseTest - Tearing down WebDriver
+2025-12-13 02:24:40 [main] INFO  c.a.tests.AutomationExerciseTest - WebDriver closed successfully

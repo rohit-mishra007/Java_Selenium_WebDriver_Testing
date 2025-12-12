@@ -1,0 +1,3 @@
+com\automation\base\BasePage.class
+com\automation\pages\LoginPage.class
+com\automation\pages\ContactPage.class

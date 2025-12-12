@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="15" passed="14" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-13T02:21:08 IST" name="Automation Exercise Test Suite" finished-at="2025-12-13T02:24:40 IST" duration-ms="211723">
+    <groups>
+    </groups>
+    <test started-at="2025-12-13T02:21:08 IST" name="Login and Contact Form Tests" finished-at="2025-12-13T02:24:40 IST" duration-ms="211723">
+      <class name="com.automation.tests.AutomationExerciseTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:21:08 IST" name="setUp" finished-at="2025-12-13T02:21:10 IST" duration-ms="2085" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testContactFormWithEmptyMessage()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:21:10 IST" name="testContactFormWithEmptyMessage" description="Test contact form with empty message field" finished-at="2025-12-13T02:21:27 IST" duration-ms="17275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testContactFormWithEmptyMessage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:21:27 IST" name="tearDown" finished-at="2025-12-13T02:21:28 IST" duration-ms="288" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:21:28 IST" name="setUp" finished-at="2025-12-13T02:21:29 IST" duration-ms="1046" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testContactFormWithEmptyName()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:21:29 IST" name="testContactFormWithEmptyName" description="Test contact form with empty name field" finished-at="2025-12-13T02:21:34 IST" duration-ms="4972" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testContactFormWithEmptyName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:21:34 IST" name="tearDown" finished-at="2025-12-13T02:21:34 IST" duration-ms="393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:21:34 IST" name="setUp" finished-at="2025-12-13T02:21:35 IST" duration-ms="1036" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testContactFormWithInvalidEmail()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:21:35 IST" name="testContactFormWithInvalidEmail" description="Test contact form with invalid email format" finished-at="2025-12-13T02:21:50 IST" duration-ms="15195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testContactFormWithInvalidEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:21:50 IST" name="tearDown" finished-at="2025-12-13T02:21:51 IST" duration-ms="362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:21:51 IST" name="setUp" finished-at="2025-12-13T02:21:52 IST" duration-ms="1041" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testContactFormWithLongText()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:21:52 IST" name="testContactFormWithLongText" description="Test contact form with long text input" finished-at="2025-12-13T02:22:09 IST" duration-ms="17180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testContactFormWithLongText -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:09 IST" name="tearDown" finished-at="2025-12-13T02:22:09 IST" duration-ms="348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:09 IST" name="setUp" finished-at="2025-12-13T02:22:10 IST" duration-ms="1015" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testContactFormWithSpecialCharacters()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:10 IST" name="testContactFormWithSpecialCharacters" description="Test contact form with special characters in message" finished-at="2025-12-13T02:22:28 IST" duration-ms="17692" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testContactFormWithSpecialCharacters -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:28 IST" name="tearDown" finished-at="2025-12-13T02:22:28 IST" duration-ms="361" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:28 IST" name="setUp" finished-at="2025-12-13T02:22:29 IST" duration-ms="1016" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testContactPageNavigation()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:29 IST" name="testContactPageNavigation" description="Test contact page navigation" finished-at="2025-12-13T02:22:31 IST" duration-ms="2242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testContactPageNavigation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:31 IST" name="tearDown" finished-at="2025-12-13T02:22:32 IST" duration-ms="321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:32 IST" name="setUp" finished-at="2025-12-13T02:22:33 IST" duration-ms="1200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginThenContactForm()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:33 IST" name="testLoginThenContactForm" description="Test login followed by contact form submission" finished-at="2025-12-13T02:22:42 IST" duration-ms="8730" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginThenContactForm -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:42 IST" name="tearDown" finished-at="2025-12-13T02:22:42 IST" duration-ms="386" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:42 IST" name="setUp" finished-at="2025-12-13T02:22:43 IST" duration-ms="995" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithEmptyEmail()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:43 IST" name="testLoginWithEmptyEmail" description="Test login with empty email field" finished-at="2025-12-13T02:22:57 IST" duration-ms="14326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithEmptyEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:57 IST" name="tearDown" finished-at="2025-12-13T02:22:58 IST" duration-ms="337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:58 IST" name="setUp" finished-at="2025-12-13T02:22:59 IST" duration-ms="989" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithEmptyPassword()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:22:59 IST" name="testLoginWithEmptyPassword" description="Test login with empty password field" finished-at="2025-12-13T02:23:14 IST" duration-ms="15298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithEmptyPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:23:14 IST" name="tearDown" finished-at="2025-12-13T02:23:14 IST" duration-ms="370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:23:14 IST" name="setUp" finished-at="2025-12-13T02:23:15 IST" duration-ms="1000" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithSQLInjectionInEmail()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:23:15 IST" name="testLoginWithSQLInjectionInEmail" description="Test login with SQL injection attempt in email" finished-at="2025-12-13T02:23:30 IST" duration-ms="15038" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithSQLInjectionInEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:23:30 IST" name="tearDown" finished-at="2025-12-13T02:23:31 IST" duration-ms="352" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:23:31 IST" name="setUp" finished-at="2025-12-13T02:23:32 IST" duration-ms="1006" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithSQLInjectionInPassword()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:23:32 IST" name="testLoginWithSQLInjectionInPassword" description="Test login with SQL Injection attempt in password" finished-at="2025-12-13T02:23:38 IST" duration-ms="5747" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithSQLInjectionInPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:23:38 IST" name="tearDown" finished-at="2025-12-13T02:23:38 IST" duration-ms="336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:23:38 IST" name="setUp" finished-at="2025-12-13T02:23:39 IST" duration-ms="999" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginWithSpecialCharacters()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:23:39 IST" name="testLoginWithSpecialCharacters" description="Test login with special characters" finished-at="2025-12-13T02:23:54 IST" duration-ms="14727" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginWithSpecialCharacters -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:23:54 IST" name="tearDown" finished-at="2025-12-13T02:23:54 IST" duration-ms="346" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:23:54 IST" name="setUp" finished-at="2025-12-13T02:23:55 IST" duration-ms="992" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testNegativeLoginInvalidCredentials()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:23:55 IST" name="testNegativeLoginInvalidCredentials" description="Test negative login with invalid credentials" finished-at="2025-12-13T02:24:00 IST" duration-ms="5128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNegativeLoginInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:24:00 IST" name="tearDown" finished-at="2025-12-13T02:24:00 IST" duration-ms="304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:24:00 IST" name="setUp" finished-at="2025-12-13T02:24:01 IST" duration-ms="1078" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPositiveLogin()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:24:01 IST" name="testPositiveLogin" description="Test positive login with valid credentials" finished-at="2025-12-13T02:24:29 IST" duration-ms="27426" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[User should be logged in successfully - URL: https://automationexercise.com/login expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: User should be logged in successfully - URL: https://automationexercise.com/login expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.automation.tests.AutomationExerciseTest.testPositiveLogin(AutomationExerciseTest.java:97)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:228)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:961)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:201)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:819)
+at org.testng.TestRunner.run(TestRunner.java:619)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1301)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1228)
+at org.testng.TestNG.runSuites(TestNG.java:1134)
+at org.testng.TestNG.run(TestNG.java:1101)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPositiveLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:24:29 IST" name="tearDown" finished-at="2025-12-13T02:24:29 IST" duration-ms="430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:24:29 IST" name="setUp" finished-at="2025-12-13T02:24:30 IST" duration-ms="1037" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSuccessfulContactFormSubmission()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:24:30 IST" name="testSuccessfulContactFormSubmission" description="Test successful contact form submission" finished-at="2025-12-13T02:24:39 IST" duration-ms="8869" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSuccessfulContactFormSubmission -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.automation.tests.AutomationExerciseTest@1be2019a]" started-at="2025-12-13T02:24:39 IST" name="tearDown" finished-at="2025-12-13T02:24:40 IST" duration-ms="357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.automation.tests.AutomationExerciseTest -->
+    </test> <!-- Login and Contact Form Tests -->
+  </suite> <!-- Automation Exercise Test Suite -->
+</testng-results>

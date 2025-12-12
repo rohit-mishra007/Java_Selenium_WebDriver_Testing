@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-current.dtd" >
+<suite name="Automation Exercise Test Suite" verbose="2" parallel="false">
+    <test name="Login and Contact Form Tests">
+        <classes>
+            <class name="com.automation.tests.AutomationExerciseTest">
+                <!-- Login Tests -->
+                <methods>
+                    <include name="testPositiveLogin"/>
+                    <include name="testNegativeLoginInvalidCredentials"/>
+                    <include name="testLoginWithEmptyEmail"/>
+                    <include name="testLoginWithEmptyPassword"/>
+                    <include name="testLoginWithSQLInjectionInEmail"/>
+                    <include name="testLoginWithSQLInjectionInPassword"/>
+                    <include name="testLoginWithSpecialCharacters"/>
+                </methods>
+            </class>
+            <class name="com.automation.tests.AutomationExerciseTest">
+                <!-- Contact Form Tests -->
+                <methods>
+                    <include name="testSuccessfulContactFormSubmission"/>
+                    <include name="testContactFormWithEmptyName"/>
+                    <include name="testContactFormWithInvalidEmail"/>
+                    <include name="testContactFormWithEmptyMessage"/>
+                    <include name="testContactFormWithLongText"/>
+                    <include name="testContactFormWithSpecialCharacters"/>
+                    <include name="testContactPageNavigation"/>
+                </methods>
+            </class>
+            <class name="com.automation.tests.AutomationExerciseTest">
+                <!-- Combined Flow Tests -->
+                <methods>
+                    <include name="testLoginThenContactForm"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
